@@ -1,3 +1,19 @@
+
+src/
+ ├── data/
+ │    └── dishes.json        # mock dish + ingredient data
+ ├── screens/
+ │    ├── MenuScreen.js      # main dish listing with filters
+ │    ├── IngredientScreen.js# ingredient details
+ ├── components/
+ │    ├── DishCard.js        # card UI for each dish
+ │    ├── CategoryTabs.js    # tabs for Starter/Main Course/etc.
+ └── navigation/
+      └── AppNavigator.js    # react-navigation setup
+
+
+
+
 This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
 
 # Getting Started
